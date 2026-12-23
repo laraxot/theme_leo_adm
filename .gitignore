@@ -1,0 +1,14 @@
+# Tema Leo Admin (Laraxot)
+/vendor/
+/node_modules/
+
+# --- Segreti: mai committare (bonifica 2026-12-22) ---
+.env
+.env.*
+!.env.example
+/password.php
+*.key
+*.pem
+credentials.json
+*credentials*.json
+auth.json
